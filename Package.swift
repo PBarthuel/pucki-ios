@@ -1,5 +1,5 @@
 // swift-tools-version:5.9
-// Pucki SDK 1.0.4 — généré par scripts/publish-ios.sh, ne pas éditer à la main.
+// Pucki SDK 1.0.5 — généré par scripts/publish-ios.sh, ne pas éditer à la main.
 import PackageDescription
 
 let package = Package(
@@ -11,8 +11,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "Pucki",
-            url: "https://github.com/PBarthuel/pucki-ios/releases/download/1.0.4/Pucki-1.0.4.xcframework.zip",
-            checksum: "8e5b0e2eef748bcf42ee1277d72963a7245ec04986cadd80488bdcd64642ed58"
+            url: "https://github.com/PBarthuel/pucki-ios/releases/download/1.0.5/Pucki-1.0.5.xcframework.zip",
+            checksum: "5be0cf9d068f2f504934c497230e47122adc6c34800d1c256b4c23f32f4a06c6"
         )
     ]
 )
